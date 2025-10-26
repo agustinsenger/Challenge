@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "cPjj5agEjhE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\Challenge.Infrastructure\\Challenge.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Windows\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.10\\microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512",
+    "C:\\Users\\Windows\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.10\\microsoft.extensions.logging.abstractions.9.0.10.nupkg.sha512",
+    "C:\\Users\\Windows\\.nuget\\packages\\system.diagnostics.diagnosticsource\\9.0.10\\system.diagnostics.diagnosticsource.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,16 @@
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\bin\Release\net8.0\Challenge.Application.deps.json
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\bin\Release\net8.0\Challenge.Application.dll
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\bin\Release\net8.0\Challenge.Application.pdb
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\bin\Release\net8.0\Challenge.Domain.dll
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\bin\Release\net8.0\Challenge.Domain.pdb
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\obj\Release\net8.0\Challenge.Application.csproj.AssemblyReference.cache
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\obj\Release\net8.0\Challenge.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\obj\Release\net8.0\Challenge.Application.AssemblyInfoInputs.cache
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\obj\Release\net8.0\Challenge.Application.AssemblyInfo.cs
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\obj\Release\net8.0\Challenge.Application.csproj.CoreCompileInputs.cache
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\obj\Release\net8.0\Challenge.Application.sourcelink.json
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\obj\Release\net8.0\Challeng.D9C8220B.Up2Date
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\obj\Release\net8.0\Challenge.Application.dll
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\obj\Release\net8.0\refint\Challenge.Application.dll
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\obj\Release\net8.0\Challenge.Application.pdb
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Application\obj\Release\net8.0\ref\Challenge.Application.dll

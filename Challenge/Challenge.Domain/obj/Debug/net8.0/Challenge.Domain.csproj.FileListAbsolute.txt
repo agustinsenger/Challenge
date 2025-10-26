@@ -1,0 +1,13 @@
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Domain\bin\Debug\net8.0\Challenge.Domain.deps.json
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Domain\bin\Debug\net8.0\Challenge.Domain.dll
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Domain\bin\Debug\net8.0\Challenge.Domain.pdb
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Domain\obj\Debug\net8.0\Challenge.Domain.csproj.AssemblyReference.cache
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Domain\obj\Debug\net8.0\Challenge.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Domain\obj\Debug\net8.0\Challenge.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Domain\obj\Debug\net8.0\Challenge.Domain.AssemblyInfo.cs
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Domain\obj\Debug\net8.0\Challenge.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Domain\obj\Debug\net8.0\Challenge.Domain.sourcelink.json
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Domain\obj\Debug\net8.0\Challenge.Domain.dll
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Domain\obj\Debug\net8.0\refint\Challenge.Domain.dll
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Domain\obj\Debug\net8.0\Challenge.Domain.pdb
+C:\Users\Windows\Desktop\Mis Cosas\Challenge\Challenge\Challenge.Domain\obj\Debug\net8.0\ref\Challenge.Domain.dll

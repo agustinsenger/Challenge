@@ -1,7 +1,32 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F261C2DE-ECB6-4B55-9CFD-4B07CCDCC47C}|Challenge.Tests\\Challenge.Tests.csproj|c:\\users\\windows\\desktop\\mis cosas\\challenge\\challenge\\challenge.tests\\challenge.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F261C2DE-ECB6-4B55-9CFD-4B07CCDCC47C}|Challenge.Tests\\Challenge.Tests.csproj|solutionrelative:challenge.tests\\challenge.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38778EC1-0BDB-4B2A-A25D-8A5EC87930D9}|Challenge\\Challenge.csproj|c:\\users\\windows\\desktop\\mis cosas\\challenge\\challenge\\challenge\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38778EC1-0BDB-4B2A-A25D-8A5EC87930D9}|Challenge\\Challenge.csproj|solutionrelative:challenge\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38778EC1-0BDB-4B2A-A25D-8A5EC87930D9}|Challenge\\Challenge.csproj|c:\\users\\windows\\desktop\\mis cosas\\challenge\\challenge\\challenge\\challenge.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{38778EC1-0BDB-4B2A-A25D-8A5EC87930D9}|Challenge\\Challenge.csproj|solutionrelative:challenge\\challenge.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38778EC1-0BDB-4B2A-A25D-8A5EC87930D9}|Challenge\\Challenge.csproj|c:\\users\\windows\\desktop\\mis cosas\\challenge\\challenge\\challenge\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38778EC1-0BDB-4B2A-A25D-8A5EC87930D9}|Challenge\\Challenge.csproj|solutionrelative:challenge\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D1384B5-16B9-4607-89A9-53CD40CBF3ED}|Challenge{2D1384B5-16B9-4607-89A9-53CD40CBF3ED}|C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{2D1384B5-16B9-4607-89A9-53CD40CBF3ED}|Challenge{2D1384B5-16B9-4607-89A9-53CD40CBF3ED}|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D1384B5-16B9-4607-89A9-53CD40CBF3ED}|Challenge{2D1384B5-16B9-4607-89A9-53CD40CBF3ED}|C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\prompts.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{2D1384B5-16B9-4607-89A9-53CD40CBF3ED}|Challenge{2D1384B5-16B9-4607-89A9-53CD40CBF3ED}|solutionrelative:prompts.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,8 +34,47 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Challenge.Tests",
+              "DocumentMoniker": "C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\Challenge.Tests\\Challenge.Tests.csproj",
+              "RelativeDocumentMoniker": "Challenge.Tests\\Challenge.Tests.csproj",
+              "ToolTip": "C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\Challenge.Tests\\Challenge.Tests.csproj",
+              "RelativeToolTip": "Challenge.Tests\\Challenge.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-26T03:53:33.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\Challenge\\Program.cs",
+              "RelativeDocumentMoniker": "Challenge\\Program.cs",
+              "ToolTip": "C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\Challenge\\Program.cs",
+              "RelativeToolTip": "Challenge\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwBoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T03:47:12.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Challenge.http",
+              "DocumentMoniker": "C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\Challenge\\Challenge.http",
+              "RelativeDocumentMoniker": "Challenge\\Challenge.http",
+              "ToolTip": "C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\Challenge\\Challenge.http",
+              "RelativeToolTip": "Challenge\\Challenge.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-26T03:26:59.14Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
@@ -602,6 +666,43 @@
             {
               "$type": "Bookmark",
               "Name": "ST:272:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\Challenge\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Challenge\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\Challenge\\WeatherForecast.cs",
+              "RelativeToolTip": "Challenge\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T03:26:35.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-10-25T23:52:46.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "prompts.md",
+              "DocumentMoniker": "C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\prompts.md",
+              "RelativeDocumentMoniker": "prompts.md",
+              "ToolTip": "C:\\Users\\Windows\\Desktop\\Mis Cosas\\Challenge\\Challenge\\prompts.md",
+              "RelativeToolTip": "prompts.md",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAgwNEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-10-25T20:52:20.531Z"
             }
           ]
         }

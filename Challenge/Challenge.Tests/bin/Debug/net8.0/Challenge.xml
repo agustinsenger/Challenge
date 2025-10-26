@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Challenge</name>
+    </assembly>
+    <members>
+        <member name="T:Challenge.Controllers.ProductsController">
+            <summary>
+            Endpoints para gestión de productos.
+            </summary>
+        </member>
+        <member name="M:Challenge.Controllers.ProductsController.GetAll">
+            <summary>
+            Lista todos los productos disponibles.
+            </summary>
+        </member>
+        <member name="M:Challenge.Controllers.ProductsController.GetById(System.Int32)">
+            <summary>
+            Devuelve detalle de un producto por id.
+            </summary>
+            <param name="id">Id del producto.</param>
+        </member>
+        <member name="M:Challenge.Controllers.ProductsController.Search(System.String)">
+            <summary>
+            Buscar productos por nombre o palabra clave.
+            </summary>
+            <param name="name">Término de búsqueda (query).</param>
+        </member>
+        <member name="M:Challenge.Controllers.ProductsController.GetByCategory(System.Int32)">
+            <summary>
+            Lista productos por categoría.
+            </summary>
+            <param name="categoryId">Id de la categoría.</param>
+        </member>
+        <member name="M:Challenge.Controllers.ProductsController.Create(Challenge.Application.Dtos.CreateProductDto)">
+            <summary>
+            Crea un nuevo producto (solo Admin).
+            </summary>
+            <param name="dto">Datos del producto.</param>
+        </member>
+        <member name="M:Challenge.Controllers.ProductsController.Update(System.Int32,Challenge.Application.Dtos.UpdateProductDto)">
+            <summary>
+            Actualiza un producto.
+            </summary>
+            <param name="id">Id del producto.</param>
+            <param name="dto">Datos de actualización.</param>
+        </member>
+        <member name="M:Challenge.Controllers.ProductsController.Delete(System.Int32)">
+            <summary>
+            Elimina un producto (solo Admin).
+            </summary>
+            <param name="id">Id del producto.</param>
+        </member>
+    </members>
+</doc>

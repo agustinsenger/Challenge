@@ -1,0 +1,82 @@
+[
+  {
+    "Id": 1,
+    "Name": "Camiseta",
+    "Description": "Camiseta de algodon",
+    "Price": 19.99,
+    "Stock": 100,
+    "CategoryId": 1,
+    "Category": "Ropa",
+    "Images": [ "camiseta-1.jpg" ]
+  },
+  {
+    "Id": 2,
+    "Name": "Zapatillas",
+    "Description": "Zapatillas deportivas",
+    "Price": 79.5,
+    "Stock": 50,
+    "CategoryId": 2,
+    "Category": "Calzado",
+    "Images": [ "zapatillas-1.jpg", "zapatillas-2.jpg" ]
+  },
+  {
+    "Id": 3,
+    "Name": "Pantalon",
+    "Description": "Pantalon de jean para hombre",
+    "Price": 45.75,
+    "Stock": 30,
+    "CategoryId": 1,
+    "Category": "Ropa",
+    "Images": [ "pantalon-1.jpg" ]
+  },
+  {
+    "Id": 4,
+    "Name": "Gorra",
+    "Description": "Gorra ajustable de algodon",
+    "Price": 15.0,
+    "Stock": 120,
+    "CategoryId": 1,
+    "Category": "Accesorios",
+    "Images": [ "gorra-1.jpg", "gorra-2.jpg" ]
+  },
+  {
+    "Id": 5,
+    "Name": "Botines",
+    "Description": "Botines de futbol profesionales",
+    "Price": 99.9,
+    "Stock": 25,
+    "CategoryId": 2,
+    "Category": "Calzado",
+    "Images": [ "botines-1.jpg" ]
+  },
+  {
+    "Id": 6,
+    "Name": "Smartwatch",
+    "Description": "Reloj inteligente compatible con Android y iOS",
+    "Price": 129.99,
+    "Stock": 15,
+    "CategoryId": 3,
+    "Category": "Tecnologia",
+    "Images": [ "smartwatch-1.jpg" ]
+  },
+  {
+    "Id": 7,
+    "Name": "Auriculares",
+    "Description": "Auriculares inalambricos con cancelacion de ruido",
+    "Price": 59.9,
+    "Stock": 60,
+    "CategoryId": 3,
+    "Category": "Tecnologia",
+    "Images": [ "auriculares-1.jpg", "auriculares-2.jpg" ]
+  },
+  {
+    "Id": 8,
+    "Name": "Pelota",
+    "Description": "Pelota de futbol talla 5",
+    "Price": 25.0,
+    "Stock": 80,
+    "CategoryId": 4,
+    "Category": "Deportes",
+    "Images": [ "pelota-1.jpg" ]
+  }
+]
