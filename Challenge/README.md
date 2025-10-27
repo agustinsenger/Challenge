@@ -23,16 +23,15 @@ Se utilizó un archivo JSON (`products.json`) como fuente de datos temporal, sim
 
 ## Instrucciones de configuración y ejecución
 
-1. Clonar el repositorio:
-Abrir una terminal y posicionarse en la carpeta donde se descomprimio el proyecto, ejemplo en windows:
-cd Challenge
+1. Abrí una terminal en la carpeta raíz del proyecto (donde está la solución).
 
-2. Restaurar paquetes y compilar:
+2. Ejecutá:
 dotnet restore
 dotnet build
-
-3. Ejecutar la API localmente:
 dotnet run --project Challenge
+
+3. Si esta todo OK vas a ver algo como:
+Now listening on: http://localhost:5178
 
 4. Ejecutar los tests unitarios:
 dotnet test
