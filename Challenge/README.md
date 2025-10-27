@@ -23,20 +23,27 @@ Se utilizó un archivo JSON (`products.json`) como fuente de datos temporal, sim
 
 ## Instrucciones de configuración y ejecución
 
-1. Abrí una terminal en la carpeta raíz del proyecto (donde está la solución).
+1. Instalar .NET 8 SDK desde: https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 
-2. Ejecutá:
+2. Abrí una terminal en la carpeta raíz del proyecto (donde está la solución).
+
+3. Ejecutá:
 dotnet restore
 dotnet build
 dotnet run --project Challenge
 
-3. Si esta todo OK vas a ver algo como:
+4. Si esta todo OK vas a ver algo como:
 Now listening on: http://localhost:5178
 
-4. Ejecutar los tests unitarios:
+5. Acceder a la documentación automática (Swagger) en:
+http://localhost:5178/swagger
+
+6. Probar los endpoints usando Swagger UI o Postman.
+
+7. Ejecutar los tests unitarios:
 dotnet test
 
-5. Ejecutar los tests con coverage:
+8. Ejecutar los tests con coverage:
 # Ejecutar tests y recolectar cobertura (XPlat)
 dotnet test Challenge.Tests/Challenge.Tests.csproj --configuration Release --collect:"XPlat Code Coverage" --results-directory ./TestResults
 
@@ -44,9 +51,6 @@ dotnet test Challenge.Tests/Challenge.Tests.csproj --configuration Release --col
 reportgenerator -reports:"./TestResults/*/coverage.cobertura.xml" -targetdir:"./coverage-report" -reporttypes:Html
 
 # Abrir ./coverage-report/index.htm en el navegador
-
-6. Acceder a la documentación automática (Swagger) en:
-http://localhost:5178/swagger
 
 --- 
 
